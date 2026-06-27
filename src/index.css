@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+
+
+body{
+  font-family: serif;
+  margin: 0px;
+  padding: 0px;
+    background-color:#FEF9EF;
+
+   font-family: 'Roboto', serif;
+    font-weight: 400;
+    
+}
