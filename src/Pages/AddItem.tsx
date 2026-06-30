@@ -1,4 +1,4 @@
-import {useState,useEffect} from 'react'
+import {useState} from 'react'
 import { Link,useNavigate } from 'react-router-dom'
 import type { Item } from '../types/Items';
 import supabase from '../supabase/supabase';

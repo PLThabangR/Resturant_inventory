@@ -1,5 +1,5 @@
 
-import { useState,useEffect } from 'react'
+import { useState } from 'react'
 import { Link, useNavigate } from "react-router-dom";
 import type {User} from '../../types/User'
 import { toast } from 'sonner'

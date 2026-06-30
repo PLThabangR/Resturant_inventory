@@ -1,16 +1,16 @@
 
 import NavBar from './Navbar/NavBar'
 //import toast
-import { toast } from 'sonner'
+//import { toast } from 'sonner'
 //import selector and dispatch
-import { useSelector,useDispatch } from 'react-redux'
+import { useSelector } from 'react-redux'
 //import type
-import type {RootRoot} from '../../app/store'
+import type {RootState} from '../app/store'
 
 const Home = () => {
 
-    const dispatch = useDispatch()
-    const loggedUser = useSelector((state:RootRoot) => state.auth.user)
+   
+    const loggedUser = useSelector((state:RootState) => state.auth.user)
   return (
     <div>
       <NavBar />
