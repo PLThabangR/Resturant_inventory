@@ -27,8 +27,6 @@ function App() {
           <Route path="/home" element={<Protected><Home/></Protected>} />
           <Route path="/profile" element={<Protected><ProfilePage/></Protected>} />
           <Route path="/add-item" element={<Protected><AddItem/></Protected>} />
-
-            
         </Routes>
         
       </BrowserRouter>
